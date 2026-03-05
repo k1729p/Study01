@@ -1,0 +1,12 @@
+springdoc:
+  version: v1.0.0
+  swagger-ui:
+    disable-swagger-default-url: true
+    operationsSorter: alpha
+spring:
+  jackson:
+    serialization:
+      indent_output: true
+  output:
+    ansi:
+      enabled: always
